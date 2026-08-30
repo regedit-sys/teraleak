@@ -9,7 +9,7 @@ Information about the Valve Teraleak/Terarelease, specifically the Portal 2 buil
   - Straight from the source, 13tb of goodies from an unsecured endpoint. Thanks valve!
   - Decryption tool included
 
-- Discussion servers (Note, these servers were NOT made for the purpose of discussing the terarelease!
+- Discussion servers (Note, these servers were NOT made for the purpose of discussing the terarelease! They do allow discussion, and have specific channels to do so.)
   - Valve Cut Content (YUhSMGNITTZMeTlrYVhOamIzSmtMbWRuTDJ0SE4zVnFPVU42ZVRRPQ==)
     - General discussion about anything valve betas.
   - Portal Series Beta Research (YUhSMGNITTZMeTlrYVhOamIzSmtMbWRuTDFCRlJWUkJSMFZSYm1ZPQ==)
