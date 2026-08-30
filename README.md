@@ -36,3 +36,6 @@ Information about the Valve Teraleak/Terarelease, specifically the Portal 2 buil
 - 841_7 - same time as 841_6
 - 841_8 - feb 11th 2011
 - 841_9 - (2011) "Gold Build"
+
+
+please contribute if you have any more knowledge or have something you'd like to add! https://github.com/regedit-sys/teraleak
