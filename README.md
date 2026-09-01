@@ -38,6 +38,6 @@ Valve has started checking accounts that have been launching the leaked builds, 
 - 841_7 - same time as 841_6
 - 841_8 - feb 11th 2011
 - 841_9 - (2011) "Gold Build"
-
+- 50174_0 - Mafia 2 beta build (patched repack in Steam2 Circlejerk)
 
 please contribute if you have any more knowledge or have something you'd like to add! https://github.com/regedit-sys/teraleak
